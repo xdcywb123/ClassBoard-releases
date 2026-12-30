@@ -1,12 +1,12 @@
 {
-  "notes": "ClassBoard v1.1.0：新增自动更新（国内镜像优先、离线更新包、更新保留全部内部配置）。",
   "version": "1.1.0",
-  "url": "https://cdn.jsdelivr.net/gh/xdcywb123/ClassBoard-releases@v1.1.0/ClassBoard.exe",
-  "urls": [
-    "https://fastly.jsdelivr.net/gh/xdcywb123/ClassBoard-releases@v1.1.0/ClassBoard.exe",
-    "https://gcore.jsdelivr.net/gh/xdcywb123/ClassBoard-releases@v1.1.0/ClassBoard.exe",
-    "https://raw.githubusercontent.com/xdcywb123/ClassBoard-releases/v1.1.0/ClassBoard.exe"
-  ],
+  "notes": "ClassBoard v1.1.0：新增自动更新（国内镜像优先、离线更新包、更新保留全部内部配置）。",
   "size": 581120,
+  "urls": [
+    "https://fastly.jsdelivr.net/gh/xdcywb123/ClassBoard-releases@v1.1.0/ClassBoard.dat",
+    "https://gcore.jsdelivr.net/gh/xdcywb123/ClassBoard-releases@v1.1.0/ClassBoard.dat",
+    "https://raw.githubusercontent.com/xdcywb123/ClassBoard-releases/v1.1.0/ClassBoard.dat"
+  ],
+  "url": "https://cdn.jsdelivr.net/gh/xdcywb123/ClassBoard-releases@v1.1.0/ClassBoard.dat",
   "sha256": "24801f763d3dbef141063e64f0a097550fb61621feceec81aa732d8e302b308e"
 }

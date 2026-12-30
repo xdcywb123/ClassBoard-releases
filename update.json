@@ -1,14 +1,14 @@
 {
-  "sha256": "3663e97d3422b735203fa9f16e28f831cbed2d18fe89cd9530ff1dbec2cedb72",
-  "notes": "ClassBoard v1.1.0：新增自动更新（镜像优先、离线更新包、更新保留全部内部配置）。",
-  "url": "https://fastly.jsdelivr.net/gh/xdcywb123/ClassBoard-releases@v1.1.0-r2/ClassBoard.dat",
-  "size": 583168,
-  "version": "1.1.0",
-  "tag": "v1.1.0-r2",
+  "notes": "ClassBoard v1.1.1：设置窗右上角新增低调的“检查更新”入口，更新仍会自动保留全部内部配置。",
+  "sha256": "679aaba90eefd0a89cce2abe3a966437f899e3579d66f5eed620ba777b6d194a",
+  "tag": "v1.1.1-r1",
+  "size": 584192,
+  "version": "1.1.1",
   "urls": [
-    "https://fastly.jsdelivr.net/gh/xdcywb123/ClassBoard-releases@v1.1.0-r2/ClassBoard.dat",
-    "https://gcore.jsdelivr.net/gh/xdcywb123/ClassBoard-releases@v1.1.0-r2/ClassBoard.dat",
-    "https://cdn.jsdelivr.net/gh/xdcywb123/ClassBoard-releases@v1.1.0-r2/ClassBoard.dat",
-    "https://raw.githubusercontent.com/xdcywb123/ClassBoard-releases/v1.1.0-r2/ClassBoard.dat"
-  ]
+    "https://fastly.jsdelivr.net/gh/xdcywb123/ClassBoard-releases@v1.1.1-r1/ClassBoard.dat",
+    "https://gcore.jsdelivr.net/gh/xdcywb123/ClassBoard-releases@v1.1.1-r1/ClassBoard.dat",
+    "https://cdn.jsdelivr.net/gh/xdcywb123/ClassBoard-releases@v1.1.1-r1/ClassBoard.dat",
+    "https://raw.githubusercontent.com/xdcywb123/ClassBoard-releases/v1.1.1-r1/ClassBoard.dat"
+  ],
+  "url": "https://fastly.jsdelivr.net/gh/xdcywb123/ClassBoard-releases@v1.1.1-r1/ClassBoard.dat"
 }

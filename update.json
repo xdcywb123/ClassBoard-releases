@@ -1,14 +1,14 @@
 {
-  "notes": "ClassBoard v1.1.1：设置窗右上角新增低调的“检查更新”入口，更新仍会自动保留全部内部配置。",
-  "sha256": "679aaba90eefd0a89cce2abe3a966437f899e3579d66f5eed620ba777b6d194a",
-  "tag": "v1.1.1-r1",
-  "size": 584192,
-  "version": "1.1.1",
+  "notes": "ClassBoard v1.2.0：新增考试倒计时管理窗、全屏/投屏自动暂停动画、更新管理增强（更新日志/跳过版本/一键回滚上一版）、上课模式（静音免打扰）。",
+  "sha256": "1785ecc07aa4aee6d86eae43f5d20a9690daf059dea716a8b3ed5de3742b8740",
+  "tag": "v1.2.0-r1",
+  "size": 592384,
+  "version": "1.2.0",
   "urls": [
-    "https://fastly.jsdelivr.net/gh/xdcywb123/ClassBoard-releases@v1.1.1-r1/ClassBoard.dat",
-    "https://gcore.jsdelivr.net/gh/xdcywb123/ClassBoard-releases@v1.1.1-r1/ClassBoard.dat",
-    "https://cdn.jsdelivr.net/gh/xdcywb123/ClassBoard-releases@v1.1.1-r1/ClassBoard.dat",
-    "https://raw.githubusercontent.com/xdcywb123/ClassBoard-releases/v1.1.1-r1/ClassBoard.dat"
+    "https://fastly.jsdelivr.net/gh/xdcywb123/ClassBoard-releases@v1.2.0-r1/ClassBoard.dat",
+    "https://gcore.jsdelivr.net/gh/xdcywb123/ClassBoard-releases@v1.2.0-r1/ClassBoard.dat",
+    "https://cdn.jsdelivr.net/gh/xdcywb123/ClassBoard-releases@v1.2.0-r1/ClassBoard.dat",
+    "https://raw.githubusercontent.com/xdcywb123/ClassBoard-releases/v1.2.0-r1/ClassBoard.dat"
   ],
-  "url": "https://fastly.jsdelivr.net/gh/xdcywb123/ClassBoard-releases@v1.1.1-r1/ClassBoard.dat"
+  "url": "https://fastly.jsdelivr.net/gh/xdcywb123/ClassBoard-releases@v1.2.0-r1/ClassBoard.dat"
 }

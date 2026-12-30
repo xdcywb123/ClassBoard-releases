@@ -1,0 +1,132 @@
+{
+  "_说明": "改完保存，程序会自动重新读取。subject 留空或删除表示休息/课间。",
+  "city": "Beijing",
+  "semesterStart": "2026-09-01",
+  "week1IsOdd": true,
+  "weatherRefreshMinutes": 30,
+  "_覆盖说明": "weekParity=auto/odd/even；dayOverride 0=自动 1..7=周一..周日，只在 dayOverrideDate 当天生效。",
+  "weekParity": "auto",
+  "dayOverride": 0,
+  "dayOverrideDate": "",
+  "noticeOn": false,
+  "noticeTitle": "班级公告",
+  "notice": "示例公告（可在设置里修改）",
+  "_值日说明": "7组一周一轮；duty 是旧版兼容文本，dutyGroups 优先。",
+  "dutyTitle": "值日名单",
+  "duty": "组长A：成员A、成员B",
+  "dutyGroups": [
+    {
+      "name": "第1组",
+      "leader": "组长A",
+      "members": "",
+      "sweep": "成员A、成员B",
+      "desks": "成员C、成员D",
+      "trash": "成员E",
+      "board": "成员F"
+    },
+    {
+      "name": "第2组",
+      "leader": "组长B",
+      "members": "",
+      "sweep": "成员A、成员B",
+      "desks": "成员C、成员D",
+      "trash": "成员E",
+      "board": "成员F"
+    },
+    {
+      "name": "第3组",
+      "leader": "组长C",
+      "members": "",
+      "sweep": "成员A、成员B",
+      "desks": "成员C、成员D",
+      "trash": "成员E",
+      "board": "成员F"
+    },
+    {
+      "name": "第4组",
+      "leader": "组长D",
+      "members": "",
+      "sweep": "成员A、成员B",
+      "desks": "成员C、成员D",
+      "trash": "成员E",
+      "board": "成员F"
+    },
+    {
+      "name": "第5组",
+      "leader": "组长E",
+      "members": "",
+      "sweep": "成员A、成员B",
+      "desks": "成员C、成员D",
+      "trash": "成员E",
+      "board": "成员F"
+    },
+    {
+      "name": "第6组",
+      "leader": "组长F",
+      "members": "",
+      "sweep": "成员A、成员B",
+      "desks": "成员C、成员D",
+      "trash": "成员E",
+      "board": "成员F"
+    },
+    {
+      "name": "第7组",
+      "leader": "组长G",
+      "members": "",
+      "sweep": "成员A、成员B",
+      "desks": "成员C、成员D",
+      "trash": "成员E",
+      "board": "成员F"
+    }
+  ],
+  "showDuty": false,
+  "_换组说明": "dutyWeekOverride 是手动换组生效的教学周；dutyWeekGroup 是该周要显示的组下标（0-6），下周自动恢复轮换。",
+  "dutyWeekOverride": 0,
+  "dutyWeekGroup": -1,
+  "autoStart": false,
+  "autoUpdate": true,
+  "skipUpdateVersion": "",
+  "_锁定说明": "lockLayout=true 时所有卡片不能拖动，仍可点击和编辑。",
+  "lockLayout": false,
+  "theme": "mint",
+  "shutdownGuard": true,
+  "hourlyOptimize": true,
+  "simplifyAnim": false,
+  "countdownMinutes": 5,
+  "countdownSeconds": [],
+  "uiScale": 1.0,
+  "behind": true,
+  "bottomLocked": true,
+  "_位置说明": "拖动卡片后记住的位置（x,y）；留空表示用默认位置。",
+  "posTimetable": "",
+  "posExam": "",
+  "slotChanges": [],
+  "holidays": [],
+  "exams": [
+    {
+      "name": "期末考试",
+      "date": "2027-01-13",
+      "important": true
+    }
+  ],
+  "subjectMap": {
+    "外语": "外语",
+    "生物学": "生物",
+    "体育与健康": "体育",
+    "思想政治": "政治",
+    "信息技术": "信息",
+    "班团队": "班会"
+  },
+  "days": {
+    "1": [],
+    "2": [],
+    "3": [],
+    "4": [],
+    "5": [],
+    "6": [],
+    "7": []
+  },
+  "schemaVersion": 2,
+  "className": "示例班级",
+  "noticeFile": ""
+}
